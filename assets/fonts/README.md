@@ -1,13 +1,12 @@
-# Studio fonts
+# Commute fonts
 
-Variable WOFF2 fonts sourced from the official Google Fonts CSS API on October 1,
+Variable WOFF2 fonts sourced from the official Google Fonts CSS API on December 16,
 2026. Each family is licensed under the included SIL Open Font License.
 
 Source request:
-https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..600&family=Fraunces:opsz,wght@9..144,400..500&family=Space+Grotesk:wght@400..700&display=swap
+https://fonts.googleapis.com/css2?family=Overpass:wght@400..900&family=Rubik:wght@400..600&display=swap
 
-- studio-0 and studio-1: DM Sans, Latin Extended and Latin.
-- studio-2 through studio-4: Fraunces, Vietnamese, Latin Extended, and Latin.
-- studio-5 through studio-7: Space Grotesk, Vietnamese, Latin Extended, and Latin.
+- commute-0 and commute-1: Overpass, Latin Extended and Latin (headings, signage labels).
+- commute-2 and commute-3: Rubik, Latin Extended and Latin (body text).
 
 The subsets load only for their declared Unicode ranges in ../fonts.css.

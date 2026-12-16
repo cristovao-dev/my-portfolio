@@ -2,10 +2,13 @@
 
 A lightweight portfolio presenting skills, GitHub project previews, and playable browser games.
 
-The Studio design uses warm mustard, forest, and wine surfaces, bold typography,
-and playable games near the top. The current QA role is visible in the introduction;
-professional history, skills, and all qualifications remain available below the
-project collection. Earlier roles and certification details expand on demand.
+The Commute design is a small Porto street block at dusk: an isometric scene with
+an office, an arcade and a phone shop that link to work, games and apps, and a tram
+arriving at the platform. Every section is a stop on a line, and the projects form a
+departures board. The current QA role and key certifications are in the first screen;
+professional history, skills, and all qualifications follow below. Earlier roles and
+certification details expand on demand. Fonts (Overpass and Rubik) are self-hosted in
+`assets/fonts/`; DESIGN.md describes the system.
 
 ## Local preview
 

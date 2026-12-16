@@ -170,32 +170,55 @@ function iconLink(href, text, label) {
   return link;
 }
 
+// Each project is a stop on the line: games on the coral line, apps on the mint line.
 function createProjectCard(project) {
   const card = document.createElement("article");
-  card.className = "repo-card";
+  card.className = `repo-card ${project.category}`;
 
   const heading = document.createElement("h3");
   heading.textContent = project.name;
+  card.append(heading);
+
+  if (project.play) {
+    const link = iconLink(project.play, "Play", `Play ${project.name}, early build (opens in a new tab)`);
+    link.className = "chip";
+    card.append(link);
+  } else if (project.source) {
+    const link = iconLink(project.source, "Source", `${project.name} source on GitHub (opens in a new tab)`);
+    link.className = "chip";
+    card.append(link);
+  }
 
   const description = document.createElement("p");
   description.textContent = project.description;
 
-  const meta = document.createElement("div");
-  meta.className = "repo-meta";
+  const meta = document.createElement("span");
+  meta.className = "meta";
+  meta.textContent = `${project.language} · ${project.platform}${project.play ? " · Early build" : ""}`;
 
-  const tech = document.createElement("span");
-  tech.className = "tag";
-  tech.textContent = `${project.language} · ${project.platform}`;
-  meta.append(tech);
-
-  if (project.play) {
-    meta.append(iconLink(project.play, "Play", `Play ${project.name} (opens in a new tab)`));
-  } else if (project.source) {
-    meta.append(iconLink(project.source, "Source", `${project.name} source on GitHub (opens in a new tab)`));
-  }
-
-  card.append(heading, description, meta);
+  card.append(description, meta);
   return card;
+}
+
+// Counts shown in the street scene and the line strip come from the data.
+function showCounts() {
+  const games = projects.filter((project) => project.category === "game");
+  const apps = projects.filter((project) => project.category === "app");
+  const playable = games.filter((project) => project.play).length;
+  const labels = {
+    game: { short: `Games · ${games.length}`, long: `Games: ${games.length}, ${playable} playable` },
+    app: { short: `Apps · ${apps.length}`, long: `Apps and tools: ${apps.length}` }
+  };
+  Object.entries(labels).forEach(([key, label]) => {
+    const sceneLink = document.querySelector(`[data-scene="${key}"]`);
+    const sceneText = document.querySelector(`[data-scene-label="${key}"]`);
+    if (sceneLink) sceneLink.setAttribute("aria-label", label.long);
+    if (sceneText) sceneText.textContent = label.short;
+  });
+  const gameSummary = document.querySelector('[data-count="game-summary"]');
+  const appSummary = document.querySelector('[data-count="app-summary"]');
+  if (gameSummary) gameSummary.textContent = `${playable} playable, ${games.length} in all`;
+  if (appSummary) appSummary.textContent = `${apps.length} projects`;
 }
 
 function renderProjects(filter = "all") {
@@ -220,4 +243,5 @@ filterButtons.forEach((button) => {
   });
 });
 
+showCounts();
 renderProjects();

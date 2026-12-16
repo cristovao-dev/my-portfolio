@@ -16,7 +16,7 @@ Recruiters and professional contacts need a clear professional profile. Visitors
 
 ## Confirmed direction
 
-The user selected the Studio concept on October 1, 2026: bold typography, a warm mustard surface, typographic game covers, and work near the top. They asked how certifications and their current job would be represented; keep the current Natixis role visible in the introduction, highlight Salesforce Administrator and ISTQB CTFL near the professional summary, and preserve every credential in a dedicated Qualifications section.
+On December 16, 2026 the user replaced the October Studio concept (mustard surface) with "The Commute": a mashup of the transit-map and isometric-room directions. The page is a Porto street block at dusk with a tram stop; an office, an arcade and a phone shop link to work, games and apps, and every section is a stop on a line. Keep from the Studio brief: the current Natixis role visible in the introduction, Salesforce Administrator and ISTQB CTFL highlighted near the top, and every credential preserved in a dedicated Qualifications section.
 
 ## Platform
 
