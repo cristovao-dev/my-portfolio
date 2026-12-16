@@ -192,7 +192,7 @@ Titles, descriptions, build status, and a play link create the cover hierarchy. 
 
 ### Repository rows
 
-Projects form a ruled editorial list rather than separate raised cards. Each row separates title, concise description, and language/visibility metadata. Public titles link to source; private previews display plain titles. Filters expose the curated collection and update a polite live project count.
+Projects form a ruled editorial list rather than separate raised cards. Each row shows the product name, a concise description, and a language · platform line; playable games add a brick "Play" link and the public portfolio a "Source" link. Repository slugs are not shown, and private previews carry no link or repeated visibility tag. Games and Apps & tools filters show counts computed from the data and update a polite live project count.
 
 Project selection remains curated in `script.js`. Follow the local `AGENTS.md` exclusions without publishing those excluded names in tracked documentation.
 

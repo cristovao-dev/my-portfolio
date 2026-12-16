@@ -9,7 +9,7 @@ Recruiters and professional contacts need a clear professional profile. Visitors
 ## Product truth
 
 - Professional history, qualifications, skills, and contact destinations come from the existing portfolio.
-- Twelve repositories are deliberately curated in script.js. Private projects have descriptions without source links. Do not populate the collection from the entire GitHub profile.
+- Seventeen projects (as of December 2026) are deliberately curated in script.js, listed by product name. Private projects have descriptions without source links; playable games link to their builds. Do not populate the collection from the entire GitHub profile.
 - Two browser games in active development have playable links. Do not describe them as finished.
 - Follow the local AGENTS.md exclusions. Keep excluded repository names out of tracked documentation.
 - Do not invent metrics, achievements, certification verification URLs, contact details, or screenshots.
