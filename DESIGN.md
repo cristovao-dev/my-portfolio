@@ -213,7 +213,17 @@ Corners are softly rounded: chips 4px, controls 6px, the "now" block 8px, cards 
 
 ## Motion
 
-One authored moment: when the page loads, the tram glides into the platform (3.2s, exponential ease-out) and stays there. With `prefers-reduced-motion: reduce` it is already parked. Other transitions are short colour changes (0.2s).
+One authored moment: when the page loads, the tram glides into the platform (3.2s, exponential ease-out) and stays there; as it docks, the Work, Games and Apps signs switch on one after another (a short flicker, 0.2s apart). With `prefers-reduced-motion: reduce` the tram is already parked and the signs are already lit.
+
+Supporting motion is feedback only, all with `cubic-bezier(.16, 1, .3, 1)`:
+
+- **Header:** sticky on desktop; its rule turns lilac once the page scrolls. Nav links draw a lilac line underline on hover, and the section in view is marked as the current stop (mint line, `aria-current`).
+- **Buttons and chips:** colour change (0.2s), a 1px press on click (0.12s), and the ↗ arrow nudges outward on hover (a ↓ arrow nudges down for in-page links).
+- **Stops:** hovering a departure row fills its stop dot and lights its line segment; line-strip dots and the brand ring fill and grow slightly.
+- **Filters:** changing filter brings the rows in with a short stagger (25ms apart, capped at 0.3s).
+- **Disclosures:** credentials and earlier roles unfold in 0.3s.
+
+Reduced motion keeps every colour change and drops the movement (press, nudge, growth, stagger, unfold).
 
 ## Components
 
@@ -255,6 +265,6 @@ Earlier roles and each credential use native `details`/`summary` with peach mark
 
 - **Don't** use Metro do Porto's logo, official line letters or official names; this is a generic transit style.
 - **Don't** add shadows, glass or gradient text to page surfaces.
-- **Don't** loop the tram or add more ambient animation; the arrival is the one moment.
+- **Don't** loop the tram or add ambient animation; the arrival and the signs switching on are the one moment.
 - **Don't** set paragraphs in Overpass or headings in Rubik.
 - **Don't** turn private previews into source links.

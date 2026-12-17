@@ -221,9 +221,18 @@ function showCounts() {
   if (appSummary) appSummary.textContent = `${apps.length} projects`;
 }
 
-function renderProjects(filter = "all") {
+function renderProjects(filter = "all", animate = false) {
   const visible = projects.filter((project) => matchesFilter(project, filter));
-  repoGrid.replaceChildren(...visible.map(createProjectCard));
+  const cards = visible.map(createProjectCard);
+  if (animate) {
+    // Rows pull in one after another; the whole list arrives within about 0.3s.
+    cards.forEach((card, index) => {
+      card.classList.add("arriving");
+      card.style.setProperty("--delay", `${Math.min(index * 0.025, 0.3)}s`);
+      card.addEventListener("animationend", () => card.classList.remove("arriving"), { once: true });
+    });
+  }
+  repoGrid.replaceChildren(...cards);
   repoStatus.textContent = `Showing ${visible.length} project${visible.length === 1 ? "" : "s"}.`;
 }
 
@@ -239,9 +248,37 @@ filterButtons.forEach((button) => {
       item.classList.toggle("active", active);
       item.setAttribute("aria-pressed", String(active));
     });
-    renderProjects(button.dataset.filter);
+    renderProjects(button.dataset.filter, true);
   });
 });
+
+// The header tightens once the page scrolls, and the nav marks the section
+// in view as the current stop.
+const header = document.querySelector(".site-header");
+const navLinks = [...document.querySelectorAll(".top-nav a")];
+const sections = navLinks
+  .map((link) => document.querySelector(link.getAttribute("href")))
+  .filter(Boolean);
+
+function updateHeader() {
+  header.classList.toggle("scrolled", window.scrollY > 24);
+}
+updateHeader();
+window.addEventListener("scroll", updateHeader, { passive: true });
+
+if ("IntersectionObserver" in window) {
+  const visibleSections = new Map();
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => visibleSections.set(entry.target, entry.isIntersecting));
+    const current = sections.find((section) => visibleSections.get(section));
+    navLinks.forEach((link) => {
+      const active = current && link.getAttribute("href") === `#${current.id}`;
+      if (active) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    });
+  }, { rootMargin: "-30% 0px -60% 0px" });
+  sections.forEach((section) => observer.observe(section));
+}
 
 showCounts();
 renderProjects();
