@@ -1,224 +1,260 @@
 ---
-name: Cristovao Freitas Studio
-description: An expressive editorial portfolio for QA, apps, and games.
+name: Cristovao Freitas Commute
+description: A dusk transit-world portfolio for QA, apps, and games.
 colors:
-  paper: "#efbf58"
-  ink: "#24221d"
-  secondary: "#58503a"
-  rule: "#aa8638"
-  accent: "#853322"
-  forest: "#253b30"
-  forest-text: "#edf0dc"
-  wine: "#5a3038"
-  wine-text: "#f6e8d6"
-  forest-hover: "#304939"
-  wine-hover: "#693b43"
+  night: "#1c1631"
+  panel: "#251d40"
+  wall: "#3b2f5c"
+  edge: "#4a3c78"
+  cream: "#fbf1dc"
+  mute: "#d4cbea"
+  lilac: "#c7b5ff"
+  mint: "#8ee3c8"
+  coral: "#ff9a7a"
+  peach: "#ffb38a"
 typography:
   display:
-    fontFamily: "Space Grotesk, sans-serif"
-    fontSize: "clamp(3.25rem, 6.6vw, 6rem)"
-    fontWeight: 600
-    lineHeight: 1.02
-    letterSpacing: "-.035em"
+    fontFamily: "Overpass, system-ui, sans-serif"
+    fontSize: "clamp(40px, 5vw, 72px)"
+    fontWeight: 900
+    lineHeight: 1
+    letterSpacing: "-.02em"
   headline:
-    fontFamily: "Space Grotesk, sans-serif"
-    fontSize: "clamp(1.85rem, 3.6vw, 3rem)"
-    fontWeight: 500
-    lineHeight: 1.16
-    letterSpacing: "-.025em"
-  title:
-    fontFamily: "Space Grotesk, sans-serif"
-    fontSize: "1.2rem"
-    fontWeight: 500
-    lineHeight: 1.35
-    letterSpacing: "-.015em"
+    fontFamily: "Overpass, system-ui, sans-serif"
+    fontSize: "clamp(28px, 3.4vw, 42px)"
+    fontWeight: 900
+    lineHeight: 1.1
+    letterSpacing: "-.01em"
   game-title:
-    fontFamily: "Fraunces, Georgia, serif"
-    fontSize: "clamp(2.8rem, 4.5vw, 4.2rem)"
-    fontWeight: 400
-    lineHeight: 1.03
-    letterSpacing: "-.025em"
+    fontFamily: "Overpass, system-ui, sans-serif"
+    fontSize: "clamp(30px, 3.2vw, 42px)"
+    fontWeight: 900
+    lineHeight: 1.02
+  title:
+    fontFamily: "Overpass, system-ui, sans-serif"
+    fontSize: "19px"
+    fontWeight: 800
+    lineHeight: 1.3
+  role:
+    fontFamily: "Overpass, system-ui, sans-serif"
+    fontSize: "24px"
+    fontWeight: 800
+    lineHeight: 1.25
+  brand:
+    fontFamily: "Overpass, system-ui, sans-serif"
+    fontSize: "20px"
+    fontWeight: 900
+  stop:
+    fontFamily: "Overpass, system-ui, sans-serif"
+    fontSize: "17px"
+    fontWeight: 800
   body:
-    fontFamily: "DM Sans, sans-serif"
+    fontFamily: "Rubik, system-ui, sans-serif"
     fontSize: "16px"
     lineHeight: 1.6
+  lede:
+    fontFamily: "Rubik, system-ui, sans-serif"
+    fontSize: "18px"
+    lineHeight: 1.55
+  small:
+    fontFamily: "Rubik, system-ui, sans-serif"
+    fontSize: "14.5px"
+    lineHeight: 1.5
   label:
-    fontFamily: "DM Sans, sans-serif"
-    fontSize: ".85rem"
+    fontFamily: "Rubik, system-ui, sans-serif"
+    fontSize: "13px"
 rounded:
-  square: "0"
+  chip: "4px"
+  control: "6px"
+  panel: "8px"
+  card: "12px"
+  band: "14px"
+  stop: "50%"
 spacing:
   page-inset: "44px"
   page-inset-medium: "28px"
   page-inset-small: "20px"
-  section: "54px"
-  section-small: "37px"
-  card: "36px"
-  card-medium: "28px"
-  card-small: "27px"
-  grid-gap: "20px"
-  control-gap: "6px"
-  row-gap: "24px"
-  credential-gap: "48px"
+  section: "64px"
+  section-small: "48px"
+  card: "26px"
+  grid-gap: "16px"
+  row-gap: "32px"
 components:
+  button-primary:
+    backgroundColor: "{colors.peach}"
+    textColor: "{colors.night}"
+    rounded: "{rounded.control}"
+    padding: "11px 18px"
+    height: "48px"
+  button-primary-hover:
+    backgroundColor: "{colors.cream}"
+    textColor: "{colors.night}"
+    rounded: "{rounded.control}"
+    padding: "11px 18px"
+  button-ghost:
+    backgroundColor: "transparent"
+    textColor: "{colors.peach}"
+    rounded: "{rounded.control}"
+    padding: "11px 18px"
+    height: "48px"
   filter:
     backgroundColor: "transparent"
-    textColor: "{colors.ink}"
-    typography: "{typography.label}"
-    rounded: "{rounded.square}"
-    padding: "9px 13px"
+    textColor: "{colors.lilac}"
+    rounded: "{rounded.control}"
+    padding: "8px 14px"
+    height: "44px"
   filter-active:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.paper}"
-    typography: "{typography.label}"
-    rounded: "{rounded.square}"
-    padding: "9px 13px"
-  contact-link:
-    backgroundColor: "transparent"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.square}"
-    padding: "13px 20px"
-  contact-link-hover:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.paper}"
-    rounded: "{rounded.square}"
-    padding: "13px 20px"
-  game-forest:
-    backgroundColor: "{colors.forest}"
-    textColor: "{colors.forest-text}"
-    rounded: "{rounded.square}"
+    backgroundColor: "{colors.lilac}"
+    textColor: "{colors.night}"
+    rounded: "{rounded.control}"
+    padding: "8px 14px"
+  game-card:
+    backgroundColor: "{colors.panel}"
+    textColor: "{colors.cream}"
+    rounded: "{rounded.card}"
     padding: "{spacing.card}"
-  game-wine:
-    backgroundColor: "{colors.wine}"
-    textColor: "{colors.wine-text}"
-    rounded: "{rounded.square}"
-    padding: "{spacing.card}"
+  stop-chip-game:
+    backgroundColor: "{colors.coral}"
+    textColor: "{colors.night}"
+    rounded: "{rounded.chip}"
+    padding: "5px 10px"
+  stop-chip-app:
+    backgroundColor: "{colors.mint}"
+    textColor: "{colors.night}"
+    rounded: "{rounded.chip}"
+    padding: "5px 10px"
+  contact-band:
+    backgroundColor: "{colors.wall}"
+    textColor: "{colors.cream}"
+    rounded: "{rounded.band}"
+    padding: "36px 40px"
 ---
 
-# Design System: Cristovao Freitas Studio
+# Design System: Cristovao Freitas Commute
 
 ## Overview
 
-**Creative North Star: "The Editorial Studio"**
+**Creative North Star: "The Commute"**
 
-A warm, expressive studio world gives professional QA work and personal creative projects a shared identity. Mustard paper, oversized geometric headlines, and serif game covers make the portfolio feel authored and approachable. Clear body copy and visible professional evidence preserve credibility.
+The portfolio is a small Porto street block at dusk. An office stands for the QA work, an arcade for the games and a phone shop for the apps, and a tram pulls into the platform in front of them. Below the scene, everything on the site is a stop on a line: the hero strip lists the stations, and the project collection is a departures board where each project is a stop.
 
-The material language is flat and typographic: ruled lists, squared controls, and solid cover colors establish hierarchy without decorative chrome. Space opens around major statements and tightens around practical metadata. This captures the Studio direction selected by the user and the completed implementation; source styles remain the implementation authority.
+The world is flat, warm and nocturnal: violet night, lit windows, cream signage and three line colours. Overpass, a typeface drawn from highway signage, carries every heading, sign and stop name; Rubik keeps the reading text friendly. The professional facts sit in the first screen, so a recruiter reads the role, focus and certifications before the scene asks for any play.
 
-**Key Characteristics:**
+This world replaced the mustard Studio design on December 16, 2026. It was chosen by the owner from a mashup of two directions: the transit map (signage type, line strip, departures) and the isometric room (dusk palette, authored isometric scene).
 
-- Warm mustard paper and dark, legible ink.
-- Geometric editorial headings paired with expressive serif game titles.
-- Flat surfaces, straight edges, and thin structural rules.
-- Professional evidence and creative work expressed in one consistent voice.
-- Responsive reflow, native disclosure controls, and visible keyboard focus.
+**Key characteristics:**
+
+- Violet night ground with cream text and soft violet panels.
+- An authored isometric street scene whose signs are real links.
+- Line language everywhere: stops as ringed dots, a line strip, departure rows.
+- Coral marks games, mint marks apps and tools, lilac marks navigation and the career.
+- Overpass for every display role; Rubik for body text.
 
 ## Colors
 
-The palette pairs sun-warmed paper with earthy ink, brick accents, forest green, and muted wine. Normative values are in the frontmatter.
+The palette is one night ground, two violet surfaces and four light accents. Normative values are in the frontmatter.
 
-### Primary
+### Ground and surfaces
 
-- **Mustard Paper** (`paper`): the page surface and light text on ink-filled controls; the dominant identity color.
-- **Brick Accent** (`accent`): professional proof, current-role text, public-source metadata, link hover, and disclosure markers.
+- **Night** (`night`): the page ground and the text colour on light buttons and chips.
+- **Panel** (`panel`): cards, the "now" block, credentials and skill blocks.
+- **Wall** (`wall`): the contact band, and the building walls in the scene.
+- **Edge** (`edge`): 1–2px borders, rules between rows, the header rule.
 
-### Secondary
+### Text
 
-- **Forest Cover** (`forest`, `forest-hover`): a dark green typographic game surface with a modest lighter hover state.
-- **Wine Cover** (`wine`, `wine-hover`): the complementary dark red game surface and its hover state.
+- **Cream** (`cream`): headings and primary text, and the scene's sign plates.
+- **Mute** (`mute`): supporting text, dates, captions and descriptions. It keeps at least 4.5:1 on night and panel.
 
-### Neutral
+### Line colours
 
-- **Studio Ink** (`ink`): headings, primary body text, control borders, selected filters, and high-contrast focus outlines.
-- **Earthy Secondary Ink** (`secondary`): supporting descriptions, dates, captions, and metadata.
-- **Ochre Rule** (`rule`): section dividers, repository rows, credential boundaries, and unselected-filter hover borders.
-- **Forest Paper** (`forest-text`): readable copy on forest covers.
-- **Wine Paper** (`wine-text`): readable copy on wine covers and selected page text.
+- **Lilac** (`lilac`): the main line, filters, the brand ring, disclosures and links in prose.
+- **Coral** (`coral`): the games line: game stops, game chips, the arcade sign dot.
+- **Mint** (`mint`): the apps line, the headline accent word, focus rings and selection.
+- **Peach** (`peach`): primary actions (buttons, play buttons) and text links.
 
-**The Paired Surface Rule.** Keep forest and wine text on their matching dark cover surfaces; keep mustard and ink paired for page controls.
+**The Line Colour Rule.** A colour that marks a line marks only that line: coral is games, mint is apps and tools. Never swap them for decoration.
 
 ## Typography
 
-**Display Font:** Space Grotesk, with sans-serif fallback.
-**Body Font:** DM Sans, with sans-serif fallback.
-**Game Display Font:** Fraunces, with Georgia and serif fallbacks.
+**Display font:** Overpass (variable 400–900), self-hosted in `assets/fonts/`.
+**Body font:** Rubik (variable 400–600), self-hosted in `assets/fonts/`.
 
-The geometric display face makes confident editorial statements. Fraunces gives game titles their own imaginative voice while DM Sans keeps professional detail easy to read. All three families are bundled locally as WOFF2 files with their OFL licenses in `assets/fonts/`.
+Overpass carries the signage voice at heavy weights: the hero at 900, section headings at 900, stop and card titles at 800. Rubik sets every paragraph. Both fall back to the system sans.
 
 ### Hierarchy
 
-- **Display:** the frontmatter display role drives the primary statement. At the medium breakpoint it becomes `clamp(3rem, 6.6vw, 5rem)`; on small screens, `clamp(2.4rem, 9.4vw, 4.1rem)`.
-- **Headline:** section headings use the headline role with balanced wrapping.
-- **Title:** ordinary subsection and row titles use the title role. Current-role headings are enlarged to `1.45rem`.
-- **Game title:** Fraunces titles use the game-title role; small screens use `clamp(2.75rem, 12vw, 3.6rem)`.
-- **Body:** the body role has a general maximum line length of `70ch`. Intro copy is larger (`1.1rem`) and shorter (`34ch`); game descriptions are `.95rem` with a `1.55` line height.
-- **Label:** compact filters and professional metadata use small, sentence-case text. Supporting text varies from `.75rem` to `.95rem` according to density.
+- **Display:** the hero headline, with the word "worlds." in mint.
+- **Headline:** section headings, sentence case, ending with a full stop.
+- **Game title:** the two playable game cards.
+- **Role:** the current job title in Professional background.
+- **Brand:** the name in the header.
+- **Title:** project rows, earlier roles, skill and education headings.
+- **Stop:** labels on the line strip.
+- **Body / lede / small / label:** reading text, the hero lede, descriptions and metadata.
 
-**The Two Display Voices Rule.** Use Space Grotesk for the portfolio's editorial hierarchy and Fraunces for game-cover titles.
+**The Signage Rule.** Overpass is for things you would read on a sign: headings, stops, labels in the scene. Paragraphs stay in Rubik.
 
 ## Layout
 
-The centered page is capped at `1180px`, with the page-inset spacing token on each side. At `1000px` the inset becomes page-inset-medium; at `700px` it becomes page-inset-small. Sections use the section spacing token vertically, reducing to section-small on small screens.
+The page is centred and capped at `1180px`, with 44px insets (28px under 1000px, 20px under 700px). The hero is a `.9fr / 1.1fr` split with the scene on the right; under 860px the scene moves above the text. The line strip spreads five stops across the full width and wraps into two columns on tablets and phones.
 
-The desktop composition mixes open editorial columns and compact ruled lists. The hero uses a `1.8fr / .82fr` split, the two game covers use `1.35fr / 1fr`, and the portrait and biography use `.7fr / 1.7fr`. Repository rows align a title, description, and `160px` metadata column; that metadata column becomes `130px` at the medium breakpoint.
+The departures board is two columns of stops on desktop and one under 1000px. Skills, credentials and education use two columns and drop to one under 860px. Sections are spaced 64px apart (48px on phones), with headings closer to their content than to the section above.
 
-At `700px`, hero, covers, repository rows, biography, timeline, skills, credentials, education, and contact reflow into a single column. Navigation wraps visibly, filters wrap, and repository metadata aligns left. The small-screen portrait becomes a `110px` image beside its caption. Body descriptions remain bounded rather than stretching across every available column.
+## Elevation and depth
 
-## Elevation & Depth
+The surfaces are flat: no box shadows. Depth comes from the isometric scene, from panels one step lighter than the night, and from 2px edge borders. Hover changes border or fill colour; nothing lifts.
 
-The system uses no box shadows. Depth comes from dark game-cover fields, typography scale, spacing, and thin rules. Hover feedback changes color or underline weight; it does not lift surfaces.
-
-**The Flat Studio Rule.** Preserve flat surfaces and structural dividers instead of introducing ambient shadows.
+**The Flat Night Rule.** Keep depth inside the scene. Page surfaces are flat panels with borders.
 
 ## Shapes
 
-Edges are square, including filters, contact controls, game covers, and the portrait. Borders are generally a single pixel; interactive keyboard outlines are two pixels with a five-pixel offset. Arrow icons use open strokes, round caps and joins, and an `18px` footprint. Rounded icon strokes do not imply rounded containers.
+Corners are softly rounded: chips 4px, controls 6px, the "now" block 8px, cards 12px, the contact band 14px. Stops are circles with a 5px coloured ring on night. Icons are the open-stroke arrows in `assets/icons.svg`.
+
+## Motion
+
+One authored moment: when the page loads, the tram glides into the platform (3.2s, exponential ease-out) and stays there. With `prefers-reduced-motion: reduce` it is already parked. Other transitions are short colour changes (0.2s).
 
 ## Components
 
-### Buttons and links
+### Street scene
 
-Controls are direct and typographic. Filters have the label role, square corners, a minimum `44px` height, and the frontmatter padding. The selected filter inverts ink and mustard and updates `aria-pressed`; an unselected hover gains an ochre border.
+An authored SVG in consistent 2:1 isometric. The three sign plates (Work, Games, Apps) are real links with accessible names; hover and focus turn the plate mint, and focus shows a mint ring. Game and app counts on the plates come from the project data in `script.js`. The scene is a `group` with a description, and the line strip below repeats every destination as plain text links, so nobody depends on the scene.
 
-The outlined contact link has a minimum `52px` height. Hover fills it with ink and reverses its text to mustard. Plain text links retain clear underlines and often pair with a small arrow.
+### Line strip
 
-Keyboard focus uses a visible outline. Filters, contact links, and the skip link explicitly use ink outlines, including the selected filter whose text color is mustard. The skip link appears when focused.
+Five stops (Work, Games, Apps & tools, Qualifications, Contact) on a lilac line, each a link with a ringed dot in its line colour; hovering fills the dot. Counts come from the data.
 
-### Game covers
+### Buttons and filters
 
-Game covers are expressive typography on solid forest or wine fields. Desktop cards have a minimum `364px` height and card padding; medium and small layouts use the corresponding spacing tokens. Small cards have a minimum `322px` height.
+Primary buttons are peach with night text and turn cream on hover; ghost buttons are peach-outlined. Filters are lilac-outlined buttons with `aria-pressed`; the active filter fills lilac. All controls are at least 44px tall.
 
-Titles, descriptions, build status, and a play link create the cover hierarchy. Keep the visible early-build status. The footer wraps gracefully. Under `prefers-reduced-motion: no-preference`, cover hover changes background over `220ms ease-out`; reduced-motion users receive no animated cover transition. Links preserve their readable cover text color on hover.
+### Game cards
 
-### Repository rows
+Two panel cards for the playable games, with an Overpass title, description, "Browser game · Early build" status and a peach Play button. The border turns peach on hover.
 
-Projects form a ruled editorial list rather than separate raised cards. Each row separates title, concise description, and language/visibility metadata. Public titles link to source; private previews display plain titles. Filters expose the curated collection and update a polite live project count.
+### Departure rows
 
-Project selection remains curated in `script.js`. Follow the local `AGENTS.md` exclusions without publishing those excluded names in tracked documentation.
+Every project is a row with a ringed stop dot and a faint line segment in its line colour (coral for games, mint for apps). The row shows name, description, and language · platform; playable games add "Early build" and a coral Play chip, and the public portfolio a mint Source chip. Private projects never link to source.
 
-### Navigation
+### Disclosures
 
-The brand uses bold Space Grotesk; navigation uses compact DM Sans. Desktop navigation is a simple horizontal link group. At the small breakpoint, the header stacks and the links wrap visibly. Hover adds an underline; keyboard focus follows the shared outline treatment. A native skip link leads to the main content.
-
-### Professional evidence and disclosures
-
-The current job is visible in the introduction and expanded professional history. Salesforce Administrator and ISTQB CTFL are highlighted near the biography.
-
-Qualifications display all six credential names as native `summary` controls. Opening each `details` reveals issue dates, identifiers, or skills without hiding the credential's name. Earlier roles use the same native disclosure model. Ochre rules and brick markers organize these controls; supporting detail uses secondary ink.
+Earlier roles and each credential use native `details`/`summary` with peach markers. Open credentials gain a lilac border.
 
 ## Do's and Don'ts
 
 ### Do:
 
-- **Do** keep mustard paper, studio ink, and their readable reversed control pairing.
-- **Do** preserve the geometric heading and serif game-title distinction.
-- **Do** use thin rules and spacing to organize dense professional information.
-- **Do** preserve visible focus, wrapped mobile navigation, native disclosures, and reduced-motion behavior.
-- **Do** keep project previews curated and follow the local AGENTS.md exclusions.
+- **Do** keep the role, focus and the two key certifications in the first screen.
+- **Do** keep every scene destination repeated as a text link in the line strip.
+- **Do** keep coral for games and mint for apps and tools.
+- **Do** derive counts from `script.js` instead of writing numbers into markup.
+- **Do** keep the "Early build" status on both playable games.
 
 ### Don't:
 
-- **Don't** replace the flat studio surfaces with shadowed, rounded cards.
-- **Don't** apply brick link-hover text to dark game covers; preserve their paired light text.
-- **Don't** remove the ink focus outline from selected filters or outlined contact links.
-- **Don't** turn private previews into source links or imply early game builds are finished.
+- **Don't** use Metro do Porto's logo, official line letters or official names; this is a generic transit style.
+- **Don't** add shadows, glass or gradient text to page surfaces.
+- **Don't** loop the tram or add more ambient animation; the arrival is the one moment.
+- **Don't** set paragraphs in Overpass or headings in Rubik.
+- **Don't** turn private previews into source links.
